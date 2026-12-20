@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intraday Scanner</title>
+<style>
+  :root { --bg:#ffffff; --fg:#1a1a1a; --muted:#6b7280; --line:#e5e7eb; --card:#f9fafb; --accent:#0f766e; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --fg:#e8e8e8; --muted:#9aa0a6; --line:#262a31; --card:#171a20; --accent:#2dd4bf; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:16px; background:var(--bg); color:var(--fg);
+         font:15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width:900px; margin:0 auto; }
+  h1 { font-size:20px; margin:0 0 4px; }
+  .meta { color:var(--muted); font-size:13px; margin-bottom:12px; }
+  .box { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--card); }
+  table { width:100%; border-collapse:collapse; min-width:520px; }
+  th, td { padding:10px 12px; text-align:right; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th:first-child, td:first-child { text-align:left; }
+  th { cursor:pointer; user-select:none; font-size:13px; color:var(--muted); }
+  th:hover { color:var(--fg); }
+  tr:last-child td { border-bottom:none; }
+  a { color:var(--accent); text-decoration:none; font-weight:600; }
+  .empty { padding:24px; text-align:center; color:var(--muted); }
+  .note { margin-top:14px; font-size:12px; color:var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Intraday Scanner</h1>
+  <div class="meta" id="meta">Loading…</div>
+  <div class="box">
+    <table>
+      <thead><tr id="head"></tr></thead>
+      <tbody id="body"></tbody>
+    </table>
+    <div class="empty" id="empty" hidden>No stocks match right now.</div>
+  </div>
+  <p class="note">Rules: price above 27-day and 8-day EMA, 15-min close above the first 15-min candle’s high, 15-min RSI(14) above 60, price above ₹30. Data is from free, possibly delayed sources. This is a filter, not investment advice.</p>
+</div>
+<script>
+const COLS = [
+  ["symbol", "Symbol"], ["close", "Price"], ["first_candle_high", "1st candle high"],
+  ["rsi15", "RSI 15m"], ["ema8", "EMA 8"], ["ema27", "EMA 27"]
+];
+let rows = [], sortKey = "rsi15", asc = false;
+
+function render() {
+  const head = document.getElementById("head");
+  head.innerHTML = COLS.map(([k, l]) =>
+    `<th data-k="${k}">${l}${k === sortKey ? (asc ? " ▲" : " ▼") : ""}</th>`).join("");
+  head.querySelectorAll("th").forEach(th => th.onclick = () => {
+    const k = th.dataset.k;
+    asc = (k === sortKey) ? !asc : (k === "symbol");
+    sortKey = k; render();
+  });
+  const sorted = [...rows].sort((a, b) =>
+    (a[sortKey] > b[sortKey] ? 1 : -1) * (asc ? 1 : -1));
+  document.getElementById("body").innerHTML = sorted.map(r => `<tr>
+    <td><a target="_blank" rel="noopener" href="https://in.tradingview.com/chart/?symbol=NSE:${encodeURIComponent(r.symbol)}">${r.symbol}</a></td>
+    <td>${r.close}</td><td>${r.first_candle_high}</td><td>${r.rsi15}</td>
+    <td>${r.ema8}</td><td>${r.ema27}</td></tr>`).join("");
+  document.getElementById("empty").hidden = rows.length > 0;
+}
+
+async function load() {
+  const meta = document.getElementById("meta");
+  try {
+    const res = await fetch("results.json?t=" + Date.now());
+    const data = await res.json();
+    rows = data.matches || [];
+    const t = new Date(data.updated);
+    meta.textContent = `${rows.length} match${rows.length === 1 ? "" : "es"} · updated ` +
+      t.toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" });
+    render();
+  } catch (e) {
+    meta.textContent = "Could not load results yet. Run the scan once first.";
+  }
+}
+load();
+setInterval(load, 60000);
+</script>
+</body>
+</html>
