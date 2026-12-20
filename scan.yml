@@ -14,8 +14,9 @@ jobs:
       - run: python3 -m pip install --break-system-packages yfinance pandas
       - run: python3 scanner.py
       - run: python3 scanner_cpr.py
+      - run: python3 scanner_mom.py
       - run: git config user.name scanner-bot
       - run: git config user.email scanner-bot@users.noreply.github.com
-      - run: git add results.json results_cpr.json
+      - run: git add results.json results_cpr.json results_mom.json
       - run: git diff --cached --quiet || git commit -m update
       - run: git push
