@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T10:33:14",
+  "updated": "2026-12-21T10:40:52",
   "matches": [
     {
       "close": 331.4,
@@ -50,14 +50,6 @@
       "symbol": "AARTIIND"
     },
     {
-      "close": 515.0,
-      "first_candle_high": 507.0,
-      "rsi15": 72.0,
-      "ema8": 500.92,
-      "ema27": 507.62,
-      "symbol": "MAHSEAMLES"
-    },
-    {
       "close": 4753.0,
       "first_candle_high": 4670.8,
       "rsi15": 70.7,
@@ -80,6 +72,14 @@
       "ema8": 2286.39,
       "ema27": 2298.76,
       "symbol": "WELCORP"
+    },
+    {
+      "close": 513.25,
+      "first_candle_high": 507.0,
+      "rsi15": 69.3,
+      "ema8": 500.53,
+      "ema27": 507.5,
+      "symbol": "MAHSEAMLES"
     },
     {
       "close": 1258.5,
