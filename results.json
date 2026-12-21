@@ -1,237 +1,189 @@
 {
-  "updated": "2026-12-21T09:34:15",
+  "updated": "2026-12-21T10:33:14",
   "matches": [
     {
-      "close": 733.55,
-      "first_candle_high": 717.5,
-      "rsi15": 88.7,
-      "ema8": 718.93,
-      "ema27": 726.4,
-      "symbol": "TITAGARH"
-    },
-    {
-      "close": 773.1,
-      "first_candle_high": 746.95,
-      "rsi15": 86.5,
-      "ema8": 761.51,
-      "ema27": 766.04,
-      "symbol": "CANFINHOME"
-    },
-    {
-      "close": 12630.0,
-      "first_candle_high": 10646.0,
-      "rsi15": 84.4,
-      "ema8": 11150.65,
-      "ema27": 10992.19,
-      "symbol": "JSWHL"
-    },
-    {
-      "close": 4765.0,
-      "first_candle_high": 4670.8,
-      "rsi15": 75.0,
-      "ema8": 4732.83,
-      "ema27": 4715.78,
-      "symbol": "TITAN"
-    },
-    {
-      "close": 1183.8,
-      "first_candle_high": 1165.0,
-      "rsi15": 74.4,
-      "ema8": 1108.33,
-      "ema27": 1040.0,
-      "symbol": "APLLTD"
-    },
-    {
-      "close": 513.45,
-      "first_candle_high": 507.0,
-      "rsi15": 73.5,
-      "ema8": 500.58,
-      "ema27": 507.51,
-      "symbol": "MAHSEAMLES"
-    },
-    {
-      "close": 315.9,
+      "close": 331.4,
       "first_candle_high": 306.5,
-      "rsi15": 72.3,
-      "ema8": 306.18,
-      "ema27": 301.74,
+      "rsi15": 90.4,
+      "ema8": 309.63,
+      "ema27": 302.85,
       "symbol": "ENGINERSIN"
     },
     {
-      "close": 661.85,
-      "first_candle_high": 636.05,
-      "rsi15": 69.1,
-      "ema8": 630.29,
-      "ema27": 605.58,
-      "symbol": "METROPOLIS"
+      "close": 729.95,
+      "first_candle_high": 717.5,
+      "rsi15": 84.1,
+      "ema8": 718.13,
+      "ema27": 726.14,
+      "symbol": "TITAGARH"
     },
     {
-      "close": 717.5,
-      "first_candle_high": 716.5,
-      "rsi15": 68.6,
-      "ema8": 701.35,
-      "ema27": 676.36,
-      "symbol": "INDGN"
+      "close": 782.0,
+      "first_candle_high": 746.95,
+      "rsi15": 82.5,
+      "ema8": 763.49,
+      "ema27": 766.68,
+      "symbol": "CANFINHOME"
     },
     {
-      "close": 3079.9,
+      "close": 12622.0,
+      "first_candle_high": 10646.0,
+      "rsi15": 81.9,
+      "ema8": 11148.87,
+      "ema27": 10991.62,
+      "symbol": "JSWHL"
+    },
+    {
+      "close": 3119.9,
       "first_candle_high": 3064.7,
-      "rsi15": 67.6,
-      "ema8": 3053.46,
-      "ema27": 3042.36,
+      "rsi15": 80.5,
+      "ema8": 3062.35,
+      "ema27": 3045.22,
       "symbol": "TIMKEN"
     },
     {
-      "close": 459.6,
+      "close": 462.0,
       "first_candle_high": 455.95,
-      "rsi15": 67.4,
-      "ema8": 449.98,
-      "ema27": 451.12,
+      "rsi15": 73.1,
+      "ema8": 450.51,
+      "ema27": 451.29,
       "symbol": "AARTIIND"
     },
     {
-      "close": 212.34,
-      "first_candle_high": 209.2,
-      "rsi15": 67.4,
-      "ema8": 208.57,
-      "ema27": 203.59,
-      "symbol": "CAMPUS"
+      "close": 515.0,
+      "first_candle_high": 507.0,
+      "rsi15": 72.0,
+      "ema8": 500.92,
+      "ema27": 507.62,
+      "symbol": "MAHSEAMLES"
     },
     {
-      "close": 764.5,
-      "first_candle_high": 763.1,
-      "rsi15": 66.9,
-      "ema8": 758.64,
-      "ema27": 757.37,
-      "symbol": "KIMS"
+      "close": 4753.0,
+      "first_candle_high": 4670.8,
+      "rsi15": 70.7,
+      "ema8": 4730.16,
+      "ema27": 4714.92,
+      "symbol": "TITAN"
     },
     {
-      "close": 1555.9,
-      "first_candle_high": 1551.5,
-      "rsi15": 66.3,
-      "ema8": 1514.57,
-      "ema27": 1550.58,
-      "symbol": "AFFLE"
+      "close": 1480.0,
+      "first_candle_high": 1478.5,
+      "rsi15": 70.3,
+      "ema8": 1413.66,
+      "ema27": 1343.62,
+      "symbol": "AEGISLOG"
     },
     {
-      "close": 4343.8,
-      "first_candle_high": 4326.4,
-      "rsi15": 66.0,
-      "ema8": 4287.15,
-      "ema27": 4295.36,
-      "symbol": "CUMMINSIND"
-    },
-    {
-      "close": 746.55,
-      "first_candle_high": 746.4,
-      "rsi15": 65.1,
-      "ema8": 743.49,
-      "ema27": 731.08,
-      "symbol": "CAMS"
-    },
-    {
-      "close": 3495.1,
-      "first_candle_high": 3444.0,
-      "rsi15": 64.7,
-      "ema8": 3413.74,
-      "ema27": 3382.27,
-      "symbol": "BAYERCROP"
-    },
-    {
-      "close": 2363.0,
+      "close": 2372.0,
       "first_candle_high": 2343.7,
-      "rsi15": 64.5,
-      "ema8": 2284.39,
-      "ema27": 2298.12,
+      "rsi15": 69.8,
+      "ema8": 2286.39,
+      "ema27": 2298.76,
       "symbol": "WELCORP"
     },
     {
-      "close": 720.0,
-      "first_candle_high": 716.75,
-      "rsi15": 64.3,
-      "ema8": 701.94,
-      "ema27": 706.45,
-      "symbol": "JSL"
-    },
-    {
-      "close": 1341.9,
-      "first_candle_high": 1337.0,
-      "rsi15": 64.2,
-      "ema8": 1324.32,
-      "ema27": 1303.11,
-      "symbol": "RAINBOW"
-    },
-    {
-      "close": 3826.0,
-      "first_candle_high": 3786.0,
-      "rsi15": 63.5,
-      "ema8": 3816.97,
-      "ema27": 3821.66,
-      "symbol": "TATAELXSI"
-    },
-    {
-      "close": 979.9,
-      "first_candle_high": 972.0,
-      "rsi15": 63.5,
-      "ema8": 948.51,
-      "ema27": 939.16,
-      "symbol": "TECHNOE"
-    },
-    {
-      "close": 1468.5,
-      "first_candle_high": 1460.1,
-      "rsi15": 63.5,
-      "ema8": 1426.6,
-      "ema27": 1417.34,
-      "symbol": "ALIVUS"
-    },
-    {
-      "close": 1252.3,
+      "close": 1258.5,
       "first_candle_high": 1240.4,
-      "rsi15": 61.9,
-      "ema8": 1236.01,
-      "ema27": 1212.04,
+      "rsi15": 68.1,
+      "ema8": 1237.39,
+      "ema27": 1212.48,
       "symbol": "LODHA"
     },
     {
-      "close": 2158.8,
-      "first_candle_high": 2099.8,
-      "rsi15": 61.5,
-      "ema8": 2083.02,
-      "ema27": 1930.26,
-      "symbol": "SAILIFE"
+      "close": 1576.2,
+      "first_candle_high": 1551.5,
+      "rsi15": 66.4,
+      "ema8": 1519.09,
+      "ema27": 1552.03,
+      "symbol": "AFFLE"
     },
     {
-      "close": 464.45,
-      "first_candle_high": 463.5,
-      "rsi15": 60.8,
-      "ema8": 456.31,
-      "ema27": 458.46,
-      "symbol": "SARDAEN"
+      "close": 4340.0,
+      "first_candle_high": 4326.4,
+      "rsi15": 64.4,
+      "ema8": 4286.31,
+      "ema27": 4295.09,
+      "symbol": "CUMMINSIND"
     },
     {
-      "close": 263.98,
+      "close": 763.5,
+      "first_candle_high": 763.1,
+      "rsi15": 63.7,
+      "ema8": 758.41,
+      "ema27": 757.3,
+      "symbol": "KIMS"
+    },
+    {
+      "close": 212.0,
+      "first_candle_high": 209.2,
+      "rsi15": 63.4,
+      "ema8": 208.5,
+      "ema27": 203.57,
+      "symbol": "CAMPUS"
+    },
+    {
+      "close": 496.05,
+      "first_candle_high": 493.65,
+      "rsi15": 63.3,
+      "ema8": 478.1,
+      "ema27": 474.95,
+      "symbol": "TRITURBINE"
+    },
+    {
+      "close": 206.5,
+      "first_candle_high": 204.5,
+      "rsi15": 62.6,
+      "ema8": 203.89,
+      "ema27": 199.62,
+      "symbol": "JYOTHYLAB"
+    },
+    {
+      "close": 1468.0,
+      "first_candle_high": 1460.1,
+      "rsi15": 61.8,
+      "ema8": 1426.49,
+      "ema27": 1417.31,
+      "symbol": "ALIVUS"
+    },
+    {
+      "close": 401.5,
+      "first_candle_high": 400.6,
+      "rsi15": 61.7,
+      "ema8": 395.31,
+      "ema27": 388.07,
+      "symbol": "EXIDEIND"
+    },
+    {
+      "close": 3489.2,
+      "first_candle_high": 3444.0,
+      "rsi15": 61.3,
+      "ema8": 3412.43,
+      "ema27": 3381.85,
+      "symbol": "BAYERCROP"
+    },
+    {
+      "close": 1579.0,
+      "first_candle_high": 1576.0,
+      "rsi15": 61.2,
+      "ema8": 1578.5,
+      "ema27": 1577.85,
+      "symbol": "GESHIP"
+    },
+    {
+      "close": 263.96,
       "first_candle_high": 260.22,
-      "rsi15": 60.7,
+      "rsi15": 60.5,
       "ema8": 259.57,
       "ema27": 252.77,
       "symbol": "TRIVENI"
     },
     {
-      "close": 495.15,
-      "first_candle_high": 493.65,
-      "rsi15": 60.7,
-      "ema8": 477.9,
-      "ema27": 474.89,
-      "symbol": "TRITURBINE"
-    },
-    {
-      "close": 483.8,
-      "first_candle_high": 481.0,
-      "rsi15": 60.1,
-      "ema8": 481.95,
-      "ema27": 482.72,
-      "symbol": "MANYAVAR"
+      "close": 464.75,
+      "first_candle_high": 462.9,
+      "rsi15": 60.2,
+      "ema8": 464.71,
+      "ema27": 451.65,
+      "symbol": "IGIL"
     }
   ]
 }
