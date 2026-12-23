@@ -1,205 +1,229 @@
 {
-  "updated": "2026-12-23T05:34:26",
+  "updated": "2026-12-23T06:31:25",
   "matches": [
     {
-      "close": 480.7,
+      "close": 481.2,
       "first_candle_high": 420.6,
-      "rsi15": 92.1,
-      "ema8": 451.0,
-      "ema27": 467.69,
+      "rsi15": 87.1,
+      "ema8": 451.11,
+      "ema27": 467.73,
       "symbol": "JBMA"
     },
     {
-      "close": 23390.0,
-      "first_candle_high": 23040.0,
-      "rsi15": 79.0,
-      "ema8": 22846.62,
-      "ema27": 21968.03,
-      "symbol": "NEULANDLAB"
+      "close": 1013.9,
+      "first_candle_high": 911.75,
+      "rsi15": 79.5,
+      "ema8": 977.54,
+      "ema27": 996.38,
+      "symbol": "OLECTRA"
     },
     {
-      "close": 1113.0,
-      "first_candle_high": 1105.8,
-      "rsi15": 74.3,
-      "ema8": 1093.54,
-      "ema27": 1100.76,
-      "symbol": "AAVAS"
+      "close": 933.85,
+      "first_candle_high": 930.0,
+      "rsi15": 73.1,
+      "ema8": 907.28,
+      "ema27": 877.75,
+      "symbol": "CHALET"
     },
     {
-      "close": 600.05,
-      "first_candle_high": 582.9,
-      "rsi15": 74.0,
-      "ema8": 567.73,
-      "ema27": 531.05,
-      "symbol": "COHANCE"
-    },
-    {
-      "close": 218.31,
-      "first_candle_high": 211.58,
-      "rsi15": 71.5,
-      "ema8": 210.72,
-      "ema27": 204.64,
-      "symbol": "CAMPUS"
-    },
-    {
-      "close": 1980.0,
-      "first_candle_high": 1979.3,
-      "rsi15": 70.3,
-      "ema8": 1821.89,
-      "ema27": 1693.11,
-      "symbol": "POLYMED"
-    },
-    {
-      "close": 9675.0,
-      "first_candle_high": 9567.0,
-      "rsi15": 70.3,
-      "ema8": 9517.8,
-      "ema27": 9648.82,
-      "symbol": "OFSS"
-    },
-    {
-      "close": 2288.8,
-      "first_candle_high": 2258.7,
-      "rsi15": 70.0,
-      "ema8": 2268.4,
-      "ema27": 2231.98,
-      "symbol": "PHOENIXLTD"
-    },
-    {
-      "close": 1512.4,
-      "first_candle_high": 1505.9,
-      "rsi15": 70.0,
-      "ema8": 1456.37,
-      "ema27": 1428.84,
-      "symbol": "ALIVUS"
-    },
-    {
-      "close": 1534.1,
-      "first_candle_high": 1507.8,
-      "rsi15": 69.9,
-      "ema8": 1469.45,
-      "ema27": 1349.7,
-      "symbol": "CYIENT"
-    },
-    {
-      "close": 524.6,
-      "first_candle_high": 522.3,
-      "rsi15": 68.4,
-      "ema8": 505.88,
-      "ema27": 508.72,
-      "symbol": "MAHSEAMLES"
-    },
-    {
-      "close": 1323.4,
-      "first_candle_high": 1311.9,
-      "rsi15": 68.2,
-      "ema8": 1314.2,
-      "ema27": 1321.22,
-      "symbol": "KPIL"
-    },
-    {
-      "close": 953.25,
-      "first_candle_high": 945.65,
-      "rsi15": 67.9,
-      "ema8": 951.64,
-      "ema27": 929.43,
-      "symbol": "MARICO"
-    },
-    {
-      "close": 403.5,
-      "first_candle_high": 397.55,
-      "rsi15": 67.9,
-      "ema8": 397.04,
-      "ema27": 389.14,
-      "symbol": "EXIDEIND"
-    },
-    {
-      "close": 403.75,
+      "close": 405.05,
       "first_candle_high": 398.9,
-      "rsi15": 67.6,
-      "ema8": 402.65,
-      "ema27": 386.66,
+      "rsi15": 72.6,
+      "ema8": 402.94,
+      "ema27": 386.75,
       "symbol": "ETERNAL"
     },
     {
-      "close": 304.3,
-      "first_candle_high": 303.1,
-      "rsi15": 65.7,
-      "ema8": 302.57,
-      "ema27": 298.25,
-      "symbol": "ITC"
+      "close": 601.65,
+      "first_candle_high": 582.9,
+      "rsi15": 72.5,
+      "ema8": 568.08,
+      "ema27": 531.17,
+      "symbol": "COHANCE"
     },
     {
-      "close": 5308.5,
-      "first_candle_high": 5288.0,
-      "rsi15": 65.6,
-      "ema8": 5248.35,
-      "ema27": 5195.24,
-      "symbol": "ALKEM"
+      "close": 9732.0,
+      "first_candle_high": 9567.0,
+      "rsi15": 71.9,
+      "ema8": 9530.47,
+      "ema27": 9652.89,
+      "symbol": "OFSS"
     },
     {
-      "close": 474.85,
+      "close": 23355.0,
+      "first_candle_high": 23040.0,
+      "rsi15": 71.1,
+      "ema8": 22838.84,
+      "ema27": 21965.53,
+      "symbol": "NEULANDLAB"
+    },
+    {
+      "close": 325.5,
+      "first_candle_high": 317.95,
+      "rsi15": 71.0,
+      "ema8": 314.55,
+      "ema27": 323.99,
+      "symbol": "REDINGTON"
+    },
+    {
+      "close": 4752.2,
+      "first_candle_high": 4745.0,
+      "rsi15": 70.9,
+      "ema8": 4582.37,
+      "ema27": 4400.04,
+      "symbol": "LTTS"
+    },
+    {
+      "close": 1330.7,
+      "first_candle_high": 1311.9,
+      "rsi15": 70.8,
+      "ema8": 1315.82,
+      "ema27": 1321.74,
+      "symbol": "KPIL"
+    },
+    {
+      "close": 1111.7,
+      "first_candle_high": 1105.8,
+      "rsi15": 70.8,
+      "ema8": 1093.25,
+      "ema27": 1100.67,
+      "symbol": "AAVAS"
+    },
+    {
+      "close": 1617.2,
+      "first_candle_high": 1605.8,
+      "rsi15": 70.7,
+      "ema8": 1568.45,
+      "ema27": 1577.34,
+      "symbol": "ECLERX"
+    },
+    {
+      "close": 525.0,
+      "first_candle_high": 522.3,
+      "rsi15": 69.5,
+      "ema8": 505.97,
+      "ema27": 508.75,
+      "symbol": "MAHSEAMLES"
+    },
+    {
+      "close": 479.4,
       "first_candle_high": 471.9,
-      "rsi15": 64.3,
-      "ema8": 468.18,
-      "ema27": 454.6,
+      "rsi15": 69.0,
+      "ema8": 469.19,
+      "ema27": 454.92,
       "symbol": "IGIL"
     },
     {
-      "close": 3765.0,
-      "first_candle_high": 3742.0,
-      "rsi15": 64.1,
-      "ema8": 3743.64,
-      "ema27": 3687.65,
-      "symbol": "SIEMENS"
+      "close": 206.79,
+      "first_candle_high": 204.49,
+      "rsi15": 68.8,
+      "ema8": 204.25,
+      "ema27": 200.02,
+      "symbol": "JYOTHYLAB"
     },
     {
-      "close": 1540.8,
+      "close": 1242.5,
+      "first_candle_high": 1234.5,
+      "rsi15": 68.6,
+      "ema8": 1239.77,
+      "ema27": 1215.19,
+      "symbol": "KPRMILL"
+    },
+    {
+      "close": 3368.2,
+      "first_candle_high": 3361.1,
+      "rsi15": 67.9,
+      "ema8": 3350.81,
+      "ema27": 3330.47,
+      "symbol": "GLAND"
+    },
+    {
+      "close": 1546.2,
       "first_candle_high": 1532.4,
-      "rsi15": 62.8,
-      "ema8": 1525.18,
-      "ema27": 1480.1,
+      "rsi15": 67.2,
+      "ema8": 1526.38,
+      "ema27": 1480.48,
       "symbol": "CIPLA"
     },
     {
-      "close": 1604.1,
+      "close": 5568.4,
+      "first_candle_high": 5535.0,
+      "rsi15": 67.1,
+      "ema8": 5521.57,
+      "ema27": 5245.88,
+      "symbol": "FLUOROCHEM"
+    },
+    {
+      "close": 217.96,
+      "first_candle_high": 211.58,
+      "rsi15": 67.1,
+      "ema8": 210.64,
+      "ema27": 204.61,
+      "symbol": "CAMPUS"
+    },
+    {
+      "close": 2287.2,
+      "first_candle_high": 2258.7,
+      "rsi15": 67.0,
+      "ema8": 2268.05,
+      "ema27": 2231.86,
+      "symbol": "PHOENIXLTD"
+    },
+    {
+      "close": 404.2,
+      "first_candle_high": 397.55,
+      "rsi15": 66.6,
+      "ema8": 397.2,
+      "ema27": 389.19,
+      "symbol": "EXIDEIND"
+    },
+    {
+      "close": 7488.0,
+      "first_candle_high": 7432.0,
+      "rsi15": 66.6,
+      "ema8": 7476.46,
+      "ema27": 7397.66,
+      "symbol": "GILLETTE"
+    },
+    {
+      "close": 1523.8,
+      "first_candle_high": 1484.2,
+      "rsi15": 65.7,
+      "ema8": 1449.79,
+      "ema27": 1365.6,
+      "symbol": "AEGISLOG"
+    },
+    {
+      "close": 5315.0,
+      "first_candle_high": 5288.0,
+      "rsi15": 65.1,
+      "ema8": 5249.79,
+      "ema27": 5195.7,
+      "symbol": "ALKEM"
+    },
+    {
+      "close": 1606.8,
       "first_candle_high": 1602.2,
-      "rsi15": 62.8,
-      "ema8": 1585.22,
-      "ema27": 1580.17,
+      "rsi15": 64.8,
+      "ema8": 1585.82,
+      "ema27": 1580.36,
       "symbol": "GESHIP"
     },
     {
-      "close": 1201.0,
-      "first_candle_high": 1199.9,
-      "rsi15": 62.1,
-      "ema8": 1142.53,
-      "ema27": 1050.94,
-      "symbol": "JUBLPHARMA"
+      "close": 11763.0,
+      "first_candle_high": 11694.0,
+      "rsi15": 63.0,
+      "ema8": 11700.34,
+      "ema27": 10968.94,
+      "symbol": "NAVINFLUOR"
     },
     {
-      "close": 2158.4,
-      "first_candle_high": 2140.5,
-      "rsi15": 61.7,
-      "ema8": 2098.51,
-      "ema27": 1946.07,
-      "symbol": "SAILIFE"
-    },
-    {
-      "close": 6179.0,
+      "close": 6187.5,
       "first_candle_high": 6173.5,
-      "rsi15": 61.5,
-      "ema8": 6146.48,
-      "ema27": 6156.48,
+      "rsi15": 62.5,
+      "ema8": 6148.37,
+      "ema27": 6157.09,
       "symbol": "ASTRAZEN"
-    },
-    {
-      "close": 1507.6,
-      "first_candle_high": 1484.2,
-      "rsi15": 60.8,
-      "ema8": 1446.19,
-      "ema27": 1364.44,
-      "symbol": "AEGISLOG"
     }
   ]
 }
