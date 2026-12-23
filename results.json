@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:31:38",
+  "updated": "2026-12-23T10:36:14",
   "matches": [
     {
       "close": 492.45,
@@ -162,20 +162,20 @@
       "symbol": "KPRMILL"
     },
     {
+      "close": 2001.3,
+      "first_candle_high": 1979.3,
+      "rsi15": 67.4,
+      "ema8": 1826.62,
+      "ema27": 1694.63,
+      "symbol": "POLYMED"
+    },
+    {
       "close": 130405.0,
       "first_candle_high": 129550.0,
       "rsi15": 67.4,
       "ema8": 130322.67,
       "ema27": 129073.32,
       "symbol": "MRF"
-    },
-    {
-      "close": 2000.1,
-      "first_candle_high": 1979.3,
-      "rsi15": 67.0,
-      "ema8": 1826.36,
-      "ema27": 1694.54,
-      "symbol": "POLYMED"
     },
     {
       "close": 4841.8,
@@ -296,14 +296,6 @@
       "ema8": 702.43,
       "ema27": 705.89,
       "symbol": "JSL"
-    },
-    {
-      "close": 2318.7,
-      "first_candle_high": 2317.1,
-      "rsi15": 60.3,
-      "ema8": 2293.63,
-      "ema27": 2299.29,
-      "symbol": "WELCORP"
     },
     {
       "close": 337.15,
