@@ -1,117 +1,93 @@
 {
-  "updated": "2026-12-24T04:45:14",
+  "updated": "2026-12-24T05:35:57",
   "matches": [
     {
-      "close": 671.8,
+      "close": 691.85,
       "first_candle_high": 643.85,
-      "rsi15": 94.3,
-      "ema8": 596.01,
-      "ema27": 588.59,
+      "rsi15": 95.5,
+      "ema8": 600.47,
+      "ema27": 590.02,
       "symbol": "JUBLINGREA"
     },
     {
-      "close": 468.3,
+      "close": 480.3,
       "first_candle_high": 437.35,
-      "rsi15": 88.0,
-      "ema8": 439.17,
-      "ema27": 446.43,
+      "rsi15": 84.4,
+      "ema8": 441.84,
+      "ema27": 447.29,
       "symbol": "GMDCLTD"
     },
     {
-      "close": 2125.9,
-      "first_candle_high": 2110.9,
-      "rsi15": 82.6,
-      "ema8": 2074.34,
-      "ema27": 2009.9,
-      "symbol": "COROMANDEL"
+      "close": 341.4,
+      "first_candle_high": 325.25,
+      "rsi15": 80.1,
+      "ema8": 321.12,
+      "ema27": 308.26,
+      "symbol": "ENGINERSIN"
     },
     {
-      "close": 12014.0,
-      "first_candle_high": 11831.0,
-      "rsi15": 76.7,
-      "ema8": 11772.64,
-      "ema27": 11044.58,
-      "symbol": "NAVINFLUOR"
-    },
-    {
-      "close": 2225.0,
-      "first_candle_high": 2223.0,
-      "rsi15": 74.6,
-      "ema8": 2141.84,
-      "ema27": 1981.54,
-      "symbol": "SAILIFE"
-    },
-    {
-      "close": 497.35,
-      "first_candle_high": 492.7,
-      "rsi15": 74.4,
-      "ema8": 485.6,
-      "ema27": 478.31,
-      "symbol": "TRITURBINE"
-    },
-    {
-      "close": 23920.0,
-      "first_candle_high": 23900.0,
-      "rsi15": 73.7,
-      "ema8": 23171.77,
-      "ema27": 22192.32,
-      "symbol": "NEULANDLAB"
-    },
-    {
-      "close": 408.4,
-      "first_candle_high": 406.0,
-      "rsi15": 73.2,
-      "ema8": 399.98,
-      "ema27": 391.14,
-      "symbol": "EXIDEIND"
-    },
-    {
-      "close": 546.1,
-      "first_candle_high": 544.3,
-      "rsi15": 73.1,
-      "ema8": 533.7,
-      "ema27": 513.26,
-      "symbol": "POONAWALLA"
-    },
-    {
-      "close": 1672.0,
-      "first_candle_high": 1663.3,
-      "rsi15": 70.9,
-      "ema8": 1662.35,
-      "ema27": 1670.37,
-      "symbol": "ICICIGI"
-    },
-    {
-      "close": 7611.0,
-      "first_candle_high": 7609.5,
-      "rsi15": 69.3,
-      "ema8": 7523.05,
-      "ema27": 7328.01,
-      "symbol": "ABB"
-    },
-    {
-      "close": 5629.8,
-      "first_candle_high": 5613.1,
-      "rsi15": 66.9,
-      "ema8": 5553.54,
-      "ema27": 5276.34,
-      "symbol": "FLUOROCHEM"
-    },
-    {
-      "close": 2893.9,
+      "close": 2923.7,
       "first_candle_high": 2890.6,
-      "rsi15": 66.5,
-      "ema8": 2801.86,
-      "ema27": 2637.78,
+      "rsi15": 75.2,
+      "ema8": 2808.48,
+      "ema27": 2639.91,
       "symbol": "LAURUSLABS"
     },
     {
-      "close": 642.35,
-      "first_candle_high": 638.4,
-      "rsi15": 60.8,
-      "ema8": 629.32,
-      "ema27": 602.82,
-      "symbol": "STARHEALTH"
+      "close": 2238.0,
+      "first_candle_high": 2223.0,
+      "rsi15": 71.2,
+      "ema8": 2144.73,
+      "ema27": 1982.47,
+      "symbol": "SAILIFE"
+    },
+    {
+      "close": 11972.0,
+      "first_candle_high": 11831.0,
+      "rsi15": 70.5,
+      "ema8": 11763.3,
+      "ema27": 11041.58,
+      "symbol": "NAVINFLUOR"
+    },
+    {
+      "close": 3384.1,
+      "first_candle_high": 3377.5,
+      "rsi15": 66.6,
+      "ema8": 3353.62,
+      "ema27": 3333.49,
+      "symbol": "GLAND"
+    },
+    {
+      "close": 494.95,
+      "first_candle_high": 492.7,
+      "rsi15": 65.0,
+      "ema8": 485.07,
+      "ema27": 478.14,
+      "symbol": "TRITURBINE"
+    },
+    {
+      "close": 407.75,
+      "first_candle_high": 406.0,
+      "rsi15": 64.4,
+      "ema8": 399.83,
+      "ema27": 391.09,
+      "symbol": "EXIDEIND"
+    },
+    {
+      "close": 220.1,
+      "first_candle_high": 219.71,
+      "rsi15": 64.2,
+      "ema8": 213.18,
+      "ema27": 206.22,
+      "symbol": "CAMPUS"
+    },
+    {
+      "close": 5618.6,
+      "first_candle_high": 5613.1,
+      "rsi15": 61.5,
+      "ema8": 5551.05,
+      "ema27": 5275.54,
+      "symbol": "FLUOROCHEM"
     }
   ]
 }
