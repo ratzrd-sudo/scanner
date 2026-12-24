@@ -1,157 +1,117 @@
 {
-  "updated": "2026-12-24T06:31:46",
+  "updated": "2026-12-24T07:50:11",
   "matches": [
     {
-      "close": 963.2,
+      "close": 959.65,
       "first_candle_high": 905.1,
-      "rsi15": 91.5,
-      "ema8": 922.24,
-      "ema27": 959.52,
+      "rsi15": 75.9,
+      "ema8": 921.45,
+      "ema27": 959.27,
       "symbol": "HOMEFIRST"
     },
     {
-      "close": 1021.1,
+      "close": 1023.2,
       "first_candle_high": 1014.8,
-      "rsi15": 76.7,
-      "ema8": 995.01,
-      "ema27": 964.55,
+      "rsi15": 70.6,
+      "ema8": 995.48,
+      "ema27": 964.7,
       "symbol": "INDUSINDBK"
     },
     {
-      "close": 53.27,
+      "close": 53.34,
       "first_candle_high": 51.73,
-      "rsi15": 71.9,
-      "ema8": 50.64,
-      "ema27": 52.98,
+      "rsi15": 70.5,
+      "ema8": 50.65,
+      "ema27": 52.99,
       "symbol": "INOXWIND"
     },
     {
-      "close": 1761.0,
-      "first_candle_high": 1746.5,
-      "rsi15": 71.7,
-      "ema8": 1752.03,
-      "ema27": 1759.1,
-      "symbol": "CHOLAFIN"
+      "close": 880.7,
+      "first_candle_high": 875.05,
+      "rsi15": 67.2,
+      "ema8": 858.39,
+      "ema27": 807.09,
+      "symbol": "ASTERDM"
     },
     {
-      "close": 11996.0,
-      "first_candle_high": 11831.0,
-      "rsi15": 71.3,
-      "ema8": 11768.64,
-      "ema27": 11043.29,
-      "symbol": "NAVINFLUOR"
-    },
-    {
-      "close": 340.1,
-      "first_candle_high": 325.25,
-      "rsi15": 71.1,
-      "ema8": 320.83,
-      "ema27": 308.16,
-      "symbol": "ENGINERSIN"
-    },
-    {
-      "close": 664.9,
-      "first_candle_high": 643.85,
-      "rsi15": 69.7,
-      "ema8": 594.48,
-      "ema27": 588.1,
-      "symbol": "JUBLINGREA"
-    },
-    {
-      "close": 473.9,
-      "first_candle_high": 437.35,
-      "rsi15": 69.1,
-      "ema8": 440.42,
-      "ema27": 446.83,
-      "symbol": "GMDCLTD"
-    },
-    {
-      "close": 408.2,
-      "first_candle_high": 406.0,
-      "rsi15": 64.7,
-      "ema8": 399.93,
-      "ema27": 391.12,
-      "symbol": "EXIDEIND"
-    },
-    {
-      "close": 2910.0,
-      "first_candle_high": 2890.6,
-      "rsi15": 64.6,
-      "ema8": 2805.43,
-      "ema27": 2638.93,
-      "symbol": "LAURUSLABS"
-    },
-    {
-      "close": 3117.1,
-      "first_candle_high": 3103.0,
-      "rsi15": 63.6,
-      "ema8": 3112.3,
-      "ema27": 3108.72,
-      "symbol": "GRASIM"
-    },
-    {
-      "close": 220.01,
-      "first_candle_high": 219.71,
-      "rsi15": 63.1,
-      "ema8": 213.16,
-      "ema27": 206.22,
-      "symbol": "CAMPUS"
-    },
-    {
-      "close": 922.15,
-      "first_candle_high": 920.0,
-      "rsi15": 63.0,
-      "ema8": 920.47,
-      "ema27": 920.35,
-      "symbol": "HINDALCO"
-    },
-    {
-      "close": 1114.4,
-      "first_candle_high": 1110.8,
-      "rsi15": 62.0,
-      "ema8": 1098.11,
-      "ema27": 1101.01,
-      "symbol": "AAVAS"
-    },
-    {
-      "close": 496.3,
-      "first_candle_high": 492.7,
-      "rsi15": 62.0,
-      "ema8": 485.37,
-      "ema27": 478.23,
-      "symbol": "TRITURBINE"
-    },
-    {
-      "close": 413.2,
+      "close": 416.3,
       "first_candle_high": 411.75,
-      "rsi15": 61.3,
-      "ema8": 410.86,
-      "ema27": 403.55,
+      "rsi15": 66.3,
+      "ema8": 411.55,
+      "ema27": 403.77,
       "symbol": "RBLBANK"
     },
     {
-      "close": 2225.0,
+      "close": 663.5,
+      "first_candle_high": 643.85,
+      "rsi15": 65.0,
+      "ema8": 594.17,
+      "ema27": 588.0,
+      "symbol": "JUBLINGREA"
+    },
+    {
+      "close": 2242.7,
       "first_candle_high": 2223.0,
-      "rsi15": 61.0,
-      "ema8": 2141.84,
-      "ema27": 1981.54,
+      "rsi15": 64.9,
+      "ema8": 2145.77,
+      "ema27": 1982.81,
       "symbol": "SAILIFE"
     },
     {
-      "close": 3389.9,
-      "first_candle_high": 3377.5,
-      "rsi15": 60.6,
-      "ema8": 3354.91,
-      "ema27": 3333.91,
-      "symbol": "GLAND"
+      "close": 11971.0,
+      "first_candle_high": 11831.0,
+      "rsi15": 64.8,
+      "ema8": 11763.08,
+      "ema27": 11041.51,
+      "symbol": "NAVINFLUOR"
     },
     {
-      "close": 1191.2,
-      "first_candle_high": 1183.0,
-      "rsi15": 60.1,
-      "ema8": 1156.99,
-      "ema27": 1068.19,
-      "symbol": "JUBLPHARMA"
+      "close": 1119.5,
+      "first_candle_high": 1110.8,
+      "rsi15": 63.4,
+      "ema8": 1099.24,
+      "ema27": 1101.37,
+      "symbol": "AAVAS"
+    },
+    {
+      "close": 1224.8,
+      "first_candle_high": 1204.9,
+      "rsi15": 62.3,
+      "ema8": 1221.47,
+      "ema27": 1185.52,
+      "symbol": "POLICYBZR"
+    },
+    {
+      "close": 219.92,
+      "first_candle_high": 219.71,
+      "rsi15": 61.4,
+      "ema8": 213.14,
+      "ema27": 206.21,
+      "symbol": "CAMPUS"
+    },
+    {
+      "close": 336.85,
+      "first_candle_high": 325.25,
+      "rsi15": 61.3,
+      "ema8": 320.11,
+      "ema27": 307.93,
+      "symbol": "ENGINERSIN"
+    },
+    {
+      "close": 468.6,
+      "first_candle_high": 437.35,
+      "rsi15": 60.7,
+      "ema8": 439.24,
+      "ema27": 446.45,
+      "symbol": "GMDCLTD"
+    },
+    {
+      "close": 2910.7,
+      "first_candle_high": 2890.6,
+      "rsi15": 60.3,
+      "ema8": 2805.59,
+      "ema27": 2638.98,
+      "symbol": "LAURUSLABS"
     }
   ]
 }
