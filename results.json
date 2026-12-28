@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T10:33:56",
+  "updated": "2026-12-28T10:40:57",
   "matches": [
     {
       "close": 1548.9,
@@ -170,6 +170,14 @@
       "symbol": "RKFORGE"
     },
     {
+      "close": 1675.8,
+      "first_candle_high": 1635.9,
+      "rsi15": 66.8,
+      "ema8": 1614.03,
+      "ema27": 1592.28,
+      "symbol": "ECLERX"
+    },
+    {
       "close": 131390.0,
       "first_candle_high": 130095.0,
       "rsi15": 66.6,
@@ -216,14 +224,6 @@
       "ema8": 1172.43,
       "ema27": 1134.09,
       "symbol": "JYOTICNC"
-    },
-    {
-      "close": 1670.9,
-      "first_candle_high": 1635.9,
-      "rsi15": 64.4,
-      "ema8": 1612.94,
-      "ema27": 1591.93,
-      "symbol": "ECLERX"
     },
     {
       "close": 8419.0,
