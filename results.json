@@ -1,53 +1,149 @@
 {
-  "updated": "2026-12-30T07:59:02",
+  "updated": "2026-12-30T08:52:06",
   "matches": [
     {
-      "close": 6220.0,
-      "first_candle_high": 6170.0,
-      "rsi15": 73.7,
-      "ema8": 6217.2,
-      "ema27": 6209.25,
-      "symbol": "PERSISTENT"
+      "close": 2430.8,
+      "first_candle_high": 2410.1,
+      "rsi15": 79.7,
+      "ema8": 2338.14,
+      "ema27": 2268.56,
+      "symbol": "PHOENIXLTD"
     },
     {
-      "close": 2259.9,
-      "first_candle_high": 2256.4,
-      "rsi15": 65.8,
-      "ema8": 2253.91,
-      "ema27": 2196.43,
-      "symbol": "COFORGE"
+      "close": 357.65,
+      "first_candle_high": 344.5,
+      "rsi15": 77.2,
+      "ema8": 349.32,
+      "ema27": 351.24,
+      "symbol": "SUMICHEM"
     },
     {
-      "close": 5576.9,
-      "first_candle_high": 5493.9,
-      "rsi15": 63.8,
-      "ema8": 5494.03,
-      "ema27": 5306.73,
-      "symbol": "FLUOROCHEM"
+      "close": 418.95,
+      "first_candle_high": 410.85,
+      "rsi15": 72.5,
+      "ema8": 407.16,
+      "ema27": 407.75,
+      "symbol": "ACMESOLAR"
     },
     {
-      "close": 380.6,
-      "first_candle_high": 378.2,
-      "rsi15": 62.3,
-      "ema8": 377.72,
-      "ema27": 370.68,
-      "symbol": "NYKAA"
-    },
-    {
-      "close": 110.35,
+      "close": 111.86,
       "first_candle_high": 110.12,
-      "rsi15": 62.1,
-      "ema8": 108.35,
-      "ema27": 109.46,
+      "rsi15": 72.4,
+      "ema8": 108.96,
+      "ema27": 109.57,
       "symbol": "JMFINANCIL"
     },
     {
-      "close": 413.5,
-      "first_candle_high": 410.85,
-      "rsi15": 61.7,
-      "ema8": 405.87,
-      "ema27": 407.56,
-      "symbol": "ACMESOLAR"
+      "close": 2271.4,
+      "first_candle_high": 2256.4,
+      "rsi15": 72.4,
+      "ema8": 2255.74,
+      "ema27": 2201.0,
+      "symbol": "COFORGE"
+    },
+    {
+      "close": 6228.5,
+      "first_candle_high": 6170.0,
+      "rsi15": 71.4,
+      "ema8": 6200.35,
+      "ema27": 6203.19,
+      "symbol": "PERSISTENT"
+    },
+    {
+      "close": 5650.0,
+      "first_candle_high": 5493.9,
+      "rsi15": 71.2,
+      "ema8": 5510.27,
+      "ema27": 5311.95,
+      "symbol": "FLUOROCHEM"
+    },
+    {
+      "close": 1224.2,
+      "first_candle_high": 1212.7,
+      "rsi15": 70.8,
+      "ema8": 1220.35,
+      "ema27": 1214.54,
+      "symbol": "LODHA"
+    },
+    {
+      "close": 3420.0,
+      "first_candle_high": 3374.8,
+      "rsi15": 70.4,
+      "ema8": 3359.12,
+      "ema27": 3338.17,
+      "symbol": "GLAND"
+    },
+    {
+      "close": 1614.8,
+      "first_candle_high": 1599.5,
+      "rsi15": 68.1,
+      "ema8": 1535.49,
+      "ema27": 1422.0,
+      "symbol": "AEGISLOG"
+    },
+    {
+      "close": 1859.7,
+      "first_candle_high": 1855.8,
+      "rsi15": 67.8,
+      "ema8": 1822.23,
+      "ema27": 1829.0,
+      "symbol": "IPCALAB"
+    },
+    {
+      "close": 3356.5,
+      "first_candle_high": 3320.1,
+      "rsi15": 67.0,
+      "ema8": 3282.71,
+      "ema27": 3061.42,
+      "symbol": "GLENMARK"
+    },
+    {
+      "close": 381.9,
+      "first_candle_high": 378.2,
+      "rsi15": 65.7,
+      "ema8": 378.01,
+      "ema27": 370.77,
+      "symbol": "NYKAA"
+    },
+    {
+      "close": 3329.3,
+      "first_candle_high": 3327.6,
+      "rsi15": 64.3,
+      "ema8": 3309.35,
+      "ema27": 3320.68,
+      "symbol": "AJANTPHARM"
+    },
+    {
+      "close": 27115.0,
+      "first_candle_high": 26860.0,
+      "rsi15": 64.1,
+      "ema8": 26917.07,
+      "ema27": 26951.32,
+      "symbol": "ABBOTINDIA"
+    },
+    {
+      "close": 924.2,
+      "first_candle_high": 919.7,
+      "rsi15": 60.9,
+      "ema8": 904.17,
+      "ema27": 893.96,
+      "symbol": "INDHOTEL"
+    },
+    {
+      "close": 1645.0,
+      "first_candle_high": 1628.7,
+      "rsi15": 60.6,
+      "ema8": 1617.81,
+      "ema27": 1596.3,
+      "symbol": "ECLERX"
+    },
+    {
+      "close": 1022.4,
+      "first_candle_high": 1013.9,
+      "rsi15": 60.2,
+      "ema8": 997.2,
+      "ema27": 964.06,
+      "symbol": "SONACOMS"
     }
   ]
 }
