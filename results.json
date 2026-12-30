@@ -1,45 +1,61 @@
 {
-  "updated": "2026-12-30T05:46:34",
+  "updated": "2026-12-30T06:52:55",
   "matches": [
     {
-      "close": 381.0,
+      "close": 381.95,
       "first_candle_high": 378.2,
-      "rsi15": 69.3,
-      "ema8": 377.81,
-      "ema27": 370.71,
+      "rsi15": 69.9,
+      "ema8": 378.02,
+      "ema27": 370.78,
       "symbol": "NYKAA"
     },
     {
-      "close": 577.0,
+      "close": 5567.0,
+      "first_candle_high": 5493.9,
+      "rsi15": 67.6,
+      "ema8": 5491.83,
+      "ema27": 5306.02,
+      "symbol": "FLUOROCHEM"
+    },
+    {
+      "close": 579.45,
       "first_candle_high": 571.45,
-      "rsi15": 67.1,
-      "ema8": 567.7,
-      "ema27": 543.3,
+      "rsi15": 67.4,
+      "ema8": 568.24,
+      "ema27": 543.47,
       "symbol": "HONASA"
     },
     {
-      "close": 923.2,
+      "close": 414.0,
+      "first_candle_high": 410.85,
+      "rsi15": 67.0,
+      "ema8": 405.98,
+      "ema27": 407.6,
+      "symbol": "ACMESOLAR"
+    },
+    {
+      "close": 1023.9,
+      "first_candle_high": 1013.9,
+      "rsi15": 66.4,
+      "ema8": 997.53,
+      "ema27": 964.17,
+      "symbol": "SONACOMS"
+    },
+    {
+      "close": 110.29,
+      "first_candle_high": 110.12,
+      "rsi15": 63.5,
+      "ema8": 108.34,
+      "ema27": 109.46,
+      "symbol": "JMFINANCIL"
+    },
+    {
+      "close": 923.3,
       "first_candle_high": 919.7,
-      "rsi15": 66.5,
-      "ema8": 903.95,
-      "ema27": 893.89,
+      "rsi15": 62.7,
+      "ema8": 903.97,
+      "ema27": 893.9,
       "symbol": "INDHOTEL"
-    },
-    {
-      "close": 592.75,
-      "first_candle_high": 591.75,
-      "rsi15": 64.0,
-      "ema8": 583.46,
-      "ema27": 582.82,
-      "symbol": "GODREJAGRO"
-    },
-    {
-      "close": 2538.5,
-      "first_candle_high": 2527.5,
-      "rsi15": 60.5,
-      "ema8": 2495.0,
-      "ema27": 2442.17,
-      "symbol": "ANANDRATHI"
     }
   ]
 }
