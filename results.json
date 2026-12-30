@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T10:30:32",
+  "updated": "2026-12-30T10:34:17",
   "matches": [
     {
       "close": 2460.0,
@@ -104,14 +104,6 @@
       "ema8": 13506.97,
       "ema27": 12787.5,
       "symbol": "CRAFTSMAN"
-    },
-    {
-      "close": 3329.7,
-      "first_candle_high": 3327.6,
-      "rsi15": 60.3,
-      "ema8": 3309.44,
-      "ema27": 3320.71,
-      "symbol": "AJANTPHARM"
     }
   ]
 }
