@@ -1,61 +1,53 @@
 {
-  "updated": "2026-12-30T06:52:55",
+  "updated": "2026-12-30T07:59:02",
   "matches": [
     {
-      "close": 381.95,
-      "first_candle_high": 378.2,
-      "rsi15": 69.9,
-      "ema8": 378.02,
-      "ema27": 370.78,
-      "symbol": "NYKAA"
+      "close": 6220.0,
+      "first_candle_high": 6170.0,
+      "rsi15": 73.7,
+      "ema8": 6217.2,
+      "ema27": 6209.25,
+      "symbol": "PERSISTENT"
     },
     {
-      "close": 5567.0,
+      "close": 2259.9,
+      "first_candle_high": 2256.4,
+      "rsi15": 65.8,
+      "ema8": 2253.91,
+      "ema27": 2196.43,
+      "symbol": "COFORGE"
+    },
+    {
+      "close": 5576.9,
       "first_candle_high": 5493.9,
-      "rsi15": 67.6,
-      "ema8": 5491.83,
-      "ema27": 5306.02,
+      "rsi15": 63.8,
+      "ema8": 5494.03,
+      "ema27": 5306.73,
       "symbol": "FLUOROCHEM"
     },
     {
-      "close": 579.45,
-      "first_candle_high": 571.45,
-      "rsi15": 67.4,
-      "ema8": 568.24,
-      "ema27": 543.47,
-      "symbol": "HONASA"
+      "close": 380.6,
+      "first_candle_high": 378.2,
+      "rsi15": 62.3,
+      "ema8": 377.72,
+      "ema27": 370.68,
+      "symbol": "NYKAA"
     },
     {
-      "close": 414.0,
-      "first_candle_high": 410.85,
-      "rsi15": 67.0,
-      "ema8": 405.98,
-      "ema27": 407.6,
-      "symbol": "ACMESOLAR"
-    },
-    {
-      "close": 1023.9,
-      "first_candle_high": 1013.9,
-      "rsi15": 66.4,
-      "ema8": 997.53,
-      "ema27": 964.17,
-      "symbol": "SONACOMS"
-    },
-    {
-      "close": 110.29,
+      "close": 110.35,
       "first_candle_high": 110.12,
-      "rsi15": 63.5,
-      "ema8": 108.34,
+      "rsi15": 62.1,
+      "ema8": 108.35,
       "ema27": 109.46,
       "symbol": "JMFINANCIL"
     },
     {
-      "close": 923.3,
-      "first_candle_high": 919.7,
-      "rsi15": 62.7,
-      "ema8": 903.97,
-      "ema27": 893.9,
-      "symbol": "INDHOTEL"
+      "close": 413.5,
+      "first_candle_high": 410.85,
+      "rsi15": 61.7,
+      "ema8": 405.87,
+      "ema27": 407.56,
+      "symbol": "ACMESOLAR"
     }
   ]
 }
