@@ -1,109 +1,93 @@
 {
-  "updated": "2026-12-30T10:34:17",
+  "updated": "2026-12-31T04:47:56",
   "matches": [
     {
-      "close": 2460.0,
-      "first_candle_high": 2410.1,
-      "rsi15": 79.8,
-      "ema8": 2344.63,
-      "ema27": 2270.65,
-      "symbol": "PHOENIXLTD"
+      "close": 7458.5,
+      "first_candle_high": 7394.5,
+      "rsi15": 79.5,
+      "ema8": 7183.08,
+      "ema27": 7370.03,
+      "symbol": "POLYCAB"
     },
     {
-      "close": 1557.0,
-      "first_candle_high": 1527.8,
-      "rsi15": 76.8,
-      "ema8": 1508.75,
-      "ema27": 1523.76,
+      "close": 537.25,
+      "first_candle_high": 533.3,
+      "rsi15": 77.0,
+      "ema8": 532.71,
+      "ema27": 537.14,
+      "symbol": "HINDZINC"
+    },
+    {
+      "close": 919.25,
+      "first_candle_high": 914.7,
+      "rsi15": 75.1,
+      "ema8": 909.35,
+      "ema27": 915.85,
+      "symbol": "HINDALCO"
+    },
+    {
+      "close": 20225.0,
+      "first_candle_high": 20050.0,
+      "rsi15": 75.0,
+      "ema8": 19871.49,
+      "ema27": 19747.57,
+      "symbol": "SOLARINDS"
+    },
+    {
+      "close": 910.8,
+      "first_candle_high": 909.95,
+      "rsi15": 68.4,
+      "ema8": 899.81,
+      "ema27": 850.61,
+      "symbol": "RKFORGE"
+    },
+    {
+      "close": 1560.7,
+      "first_candle_high": 1526.0,
+      "rsi15": 66.3,
+      "ema8": 1523.87,
+      "ema27": 1527.77,
       "symbol": "TBOTEK"
     },
     {
-      "close": 3501.0,
-      "first_candle_high": 3477.9,
-      "rsi15": 68.3,
-      "ema8": 3470.16,
-      "ema27": 3490.97,
-      "symbol": "DMART"
+      "close": 10580.0,
+      "first_candle_high": 10417.0,
+      "rsi15": 66.3,
+      "ema8": 10433.92,
+      "ema27": 10445.55,
+      "symbol": "BAJAJ-AUTO"
     },
     {
-      "close": 2289.0,
-      "first_candle_high": 2256.4,
-      "rsi15": 68.1,
-      "ema8": 2259.65,
-      "ema27": 2202.26,
-      "symbol": "COFORGE"
+      "close": 343.35,
+      "first_candle_high": 339.0,
+      "rsi15": 64.6,
+      "ema8": 333.2,
+      "ema27": 316.27,
+      "symbol": "ENGINERSIN"
     },
     {
-      "close": 2852.0,
-      "first_candle_high": 2824.9,
-      "rsi15": 67.5,
-      "ema8": 2824.71,
-      "ema27": 2755.89,
-      "symbol": "MANKIND"
-    },
-    {
-      "close": 436.5,
-      "first_candle_high": 433.4,
-      "rsi15": 66.6,
-      "ema8": 428.42,
-      "ema27": 406.08,
-      "symbol": "BIOCON"
-    },
-    {
-      "close": 1245.0,
-      "first_candle_high": 1212.7,
-      "rsi15": 64.1,
-      "ema8": 1224.97,
-      "ema27": 1216.02,
-      "symbol": "LODHA"
-    },
-    {
-      "close": 2167.0,
-      "first_candle_high": 2165.0,
-      "rsi15": 63.8,
-      "ema8": 2136.89,
-      "ema27": 2030.15,
-      "symbol": "SUNPHARMA"
-    },
-    {
-      "close": 383.0,
-      "first_candle_high": 378.2,
-      "rsi15": 63.7,
-      "ema8": 378.25,
-      "ema27": 370.85,
-      "symbol": "NYKAA"
-    },
-    {
-      "close": 4348.1,
-      "first_candle_high": 4306.3,
+      "close": 1313.1,
+      "first_candle_high": 1307.2,
       "rsi15": 63.6,
-      "ema8": 4306.82,
-      "ema27": 4347.23,
-      "symbol": "TVSMOTOR"
+      "ema8": 1308.61,
+      "ema27": 1312.15,
+      "symbol": "JSWSTEEL"
     },
     {
-      "close": 1656.9,
-      "first_candle_high": 1628.7,
-      "rsi15": 63.3,
-      "ema8": 1620.46,
-      "ema27": 1597.15,
-      "symbol": "ECLERX"
+      "close": 1713.1,
+      "first_candle_high": 1694.0,
+      "rsi15": 63.1,
+      "ema8": 1680.48,
+      "ema27": 1674.9,
+      "symbol": "ICICIGI"
     },
     {
-      "close": 354.7,
-      "first_candle_high": 344.5,
-      "rsi15": 62.5,
-      "ema8": 348.66,
-      "ema27": 351.03,
-      "symbol": "SUMICHEM"
-    },
-    {
-      "close": 14193.0,
-      "first_candle_high": 14007.0,
-      "rsi15": 62.1,
-      "ema8": 13506.97,
-      "ema27": 12787.5,
-      "symbol": "CRAFTSMAN"
+      "close": 27295.0,
+      "first_candle_high": 27045.0,
+      "rsi15": 60.2,
+      "ema8": 26957.07,
+      "ema27": 26964.18,
+      "symbol": "ABBOTINDIA"
     }
   ]
 }
