@@ -1,101 +1,109 @@
 {
-  "updated": "2026-12-31T05:46:01",
+  "updated": "2026-12-31T06:54:06",
   "matches": [
     {
-      "close": 1607.1,
-      "first_candle_high": 1526.0,
-      "rsi15": 73.9,
-      "ema8": 1534.18,
-      "ema27": 1531.09,
-      "symbol": "TBOTEK"
-    },
-    {
-      "close": 918.1,
-      "first_candle_high": 914.7,
-      "rsi15": 72.3,
-      "ema8": 909.1,
-      "ema27": 915.77,
-      "symbol": "HINDALCO"
-    },
-    {
-      "close": 661.9,
-      "first_candle_high": 650.35,
-      "rsi15": 70.3,
-      "ema8": 650.35,
-      "ema27": 657.88,
-      "symbol": "BALRAMCHIN"
-    },
-    {
-      "close": 4556.7,
-      "first_candle_high": 4453.0,
-      "rsi15": 68.5,
-      "ema8": 4504.68,
-      "ema27": 4518.68,
-      "symbol": "BLUEDART"
-    },
-    {
-      "close": 1232.0,
+      "close": 1255.3,
       "first_candle_high": 1221.5,
-      "rsi15": 67.6,
-      "ema8": 1190.74,
-      "ema27": 1182.85,
+      "rsi15": 77.5,
+      "ema8": 1195.92,
+      "ema27": 1184.51,
       "symbol": "TORNTPOWER"
     },
     {
-      "close": 20120.0,
-      "first_candle_high": 20050.0,
-      "rsi15": 66.2,
-      "ema8": 19848.16,
-      "ema27": 19740.07,
-      "symbol": "SOLARINDS"
+      "close": 1620.9,
+      "first_candle_high": 1526.0,
+      "rsi15": 75.1,
+      "ema8": 1537.25,
+      "ema27": 1532.07,
+      "symbol": "TBOTEK"
     },
     {
-      "close": 864.25,
-      "first_candle_high": 855.95,
-      "rsi15": 65.7,
-      "ema8": 857.43,
-      "ema27": 835.91,
-      "symbol": "NATCOPHARM"
+      "close": 1730.4,
+      "first_candle_high": 1694.0,
+      "rsi15": 69.8,
+      "ema8": 1684.33,
+      "ema27": 1676.13,
+      "symbol": "ICICIGI"
     },
     {
-      "close": 111.5,
-      "first_candle_high": 110.96,
-      "rsi15": 63.2,
-      "ema8": 109.31,
-      "ema27": 109.63,
-      "symbol": "JMFINANCIL"
+      "close": 1575.7,
+      "first_candle_high": 1540.2,
+      "rsi15": 68.5,
+      "ema8": 1573.27,
+      "ema27": 1563.64,
+      "symbol": "VIJAYA"
     },
     {
-      "close": 27370.0,
-      "first_candle_high": 27045.0,
-      "rsi15": 62.5,
-      "ema8": 26973.74,
-      "ema27": 26969.53,
-      "symbol": "ABBOTINDIA"
-    },
-    {
-      "close": 10563.0,
+      "close": 10625.0,
       "first_candle_high": 10417.0,
-      "rsi15": 61.7,
-      "ema8": 10430.14,
-      "ema27": 10444.34,
+      "rsi15": 66.9,
+      "ema8": 10443.92,
+      "ema27": 10448.76,
       "symbol": "BAJAJ-AUTO"
     },
     {
-      "close": 3346.1,
+      "close": 868.2,
+      "first_candle_high": 855.95,
+      "rsi15": 66.8,
+      "ema8": 858.31,
+      "ema27": 836.2,
+      "symbol": "NATCOPHARM"
+    },
+    {
+      "close": 662.0,
+      "first_candle_high": 650.35,
+      "rsi15": 66.4,
+      "ema8": 650.37,
+      "ema27": 657.89,
+      "symbol": "BALRAMCHIN"
+    },
+    {
+      "close": 4552.2,
+      "first_candle_high": 4453.0,
+      "rsi15": 66.1,
+      "ema8": 4503.68,
+      "ema27": 4518.36,
+      "symbol": "BLUEDART"
+    },
+    {
+      "close": 1344.5,
+      "first_candle_high": 1326.6,
+      "rsi15": 63.8,
+      "ema8": 1315.02,
+      "ema27": 1265.95,
+      "symbol": "MOTILALOFS"
+    },
+    {
+      "close": 910.6,
+      "first_candle_high": 909.95,
+      "rsi15": 63.8,
+      "ema8": 899.76,
+      "ema27": 850.59,
+      "symbol": "RKFORGE"
+    },
+    {
+      "close": 3347.9,
       "first_candle_high": 3314.0,
-      "rsi15": 61.2,
-      "ema8": 3267.41,
-      "ema27": 3230.26,
+      "rsi15": 60.9,
+      "ema8": 3267.81,
+      "ema27": 3230.39,
       "symbol": "TRENT"
     },
     {
-      "close": 341.65,
-      "first_candle_high": 339.0,
-      "rsi15": 60.5,
-      "ema8": 332.82,
-      "ema27": 316.15,
-      "symbol": "ENGINERSIN"
+      "close": 384.35,
+      "first_candle_high": 380.6,
+      "rsi15": 60.7,
+      "ema8": 383.33,
+      "ema27": 376.62,
+      "symbol": "ANGELONE"
+    },
+    {
+      "close": 27375.0,
+      "first_candle_high": 27045.0,
+      "rsi15": 60.4,
+      "ema8": 26974.85,
+      "ema27": 26969.89,
+      "symbol": "ABBOTINDIA"
     }
   ]
 }
